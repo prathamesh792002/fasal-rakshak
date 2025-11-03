@@ -1,0 +1,11 @@
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# AI Model files (we will add them later)
+*.h5
